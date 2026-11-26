@@ -10,7 +10,7 @@
 </div>
 
 
-ê°Å¸âË **Guia visual (landing + passo a passo):** [inematds.github.io/os-agentes/guia](https://inematds.github.io/os-agentes/guia/)
+ê°Å¸âË **Guia visual (landing + passo a passo):** [linnoff88-dev.github.io/arckhe-/guia](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 > **O que êÂ© isto, em uma frase:** uma skill do Claude Code que pega na sua mêÂ£o e te guia, passo a passo, na construêÂ§êÂ£o do seu prêÂ³prio **OS agêÂªntico** (um sistema operacional feito de arquivos, que entende o seu objetivo e trabalha por vocêÂª), uma camada de cada vez, dentro de qualquer pasta. VocêÂª nêÂ£o precisa saber programar. A skill faz o trabalho têÂ©cnico. VocêÂª sêÂ³ toma as decisêÂµes.
 
