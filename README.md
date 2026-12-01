@@ -1,16 +1,16 @@
 ï»¿<p align="center">
-  <img src="skills/os-agentes/assets/os-agentes-banner.png" alt="OS Agentes, o Arquiteto de Sistemas de IA: vocêÂª constrêÂ³i a base. As seis camadas Identidade, Contexto, Regras, Skills, Tools e Agentes formando o Agentic OS, sob o lema arquitetura, lêÂ³gica e estrutura. NêÂ£o êÂ© sobre executar, êÂ© sobre estruturar a fundaêÂ§êÂ£o." width="100%">
+  <img src="skills/arckhe-os-agentes/assets/os-agentes-banner.png" alt="OS Agentes, o Arquiteto de Sistemas de IA: vocêÂª constrêÂ³i a base. As seis camadas Identidade, Contexto, Regras, Skills, Tools e Agentes formando o Agentic OS, sob o lema arquitetura, lêÂ³gica e estrutura. NêÂ£o êÂ© sobre executar, êÂ© sobre estruturar a fundaêÂ§êÂ£o." width="100%">
 </p>
 
 # /os-agentes
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
-ê°Å¸âË **Guia visual (landing + passo a passo):** [linnoff88-dev.github.io/arckhe-/guia](https://linnoff88-dev.github.io/arckhe-/guia/)
+ê°Å¸âË **Guia visual (landing + passo a passo):** [https://linnoff88-dev.github.io/arckhe-/guia](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 > **O que êÂ© isto, em uma frase:** uma skill do Claude Code que pega na sua mêÂ£o e te guia, passo a passo, na construêÂ§êÂ£o do seu prêÂ³prio **OS agêÂªntico** (um sistema operacional feito de arquivos, que entende o seu objetivo e trabalha por vocêÂª), uma camada de cada vez, dentro de qualquer pasta. VocêÂª nêÂ£o precisa saber programar. A skill faz o trabalho têÂ©cnico. VocêÂª sêÂ³ toma as decisêÂµes.
 
@@ -19,7 +19,7 @@ Pense nela como um treinador particular. VocêÂª diz aonde quer chegar, ela 
 Tudo se apoia numa êÂºnica ideia: **um OS agêÂªntico êÂ©, na maior parte, encanamento. O modelo de IA êÂ© os 20% baratos.** VocêÂª nêÂ£o consegue conversar com os seus dados se os bastidores estêÂ£o uma bagunêÂ§a. Por isso a skill arruma os bastidores primeiro, e sêÂ³ depois empilha capacidade em cima.
 
 <p align="center">
-  <img src="skills/os-agentes/assets/os-layers.png" alt="O OS AgêÂªntico: seis camadas construêÂ­das de baixo para cima, Identidade, depois Substrato, depois Regras, depois Skills, depois Ferramentas, depois Agentes" width="100%">
+  <img src="skills/arckhe-os-agentes/assets/os-layers.png" alt="O OS AgêÂªntico: seis camadas construêÂ­das de baixo para cima, Identidade, depois Substrato, depois Regras, depois Skills, depois Ferramentas, depois Agentes" width="100%">
 </p>
 
 > Seis camadas, construêÂ­das de baixo para cima. A Identidade êÂ© a fundaêÂ§êÂ£o, o Substrato (os bastidores) êÂ© a maior camada, e os Agentes ficam no topo, sêÂ³ depois que tudo abaixo deles estêÂ¡ firme.
@@ -59,7 +59,7 @@ Ela constrêÂ³i e audita as camadas na ordem que realmente funciona.
 VocêÂª dêÂ¡ sempre sêÂ³ um pequeno passo por vez. O treinador faz 2 ou 3 perguntas em portuguêÂªs claro, constrêÂ³i os arquivos de verdade quando vocêÂª responde, anota onde vocêÂª estêÂ¡, e te aponta a prêÂ³xima camada. Tudo lêÂª e escreve num mesmo `memory.md`, entêÂ£o ele sempre sabe de onde vocêÂª parou, mesmo sessêÂµes depois. PeêÂ§a uma auditoria a qualquer momento e ele pontua o OS inteiro em relaêÂ§êÂ£o ao seu objetivo e devolve o resultado para dentro do ciclo.
 
 <p align="center">
-  <img src="skills/os-agentes/assets/agentes-loop.png" alt="O loop de treino: perguntar, construir, persistir, prêÂ³ximo, todos lendo e escrevendo no memory.md, com a auditoria realimentando o ciclo" width="100%">
+  <img src="skills/arckhe-os-agentes/assets/agentes-loop.png" alt="O loop de treino: perguntar, construir, persistir, prêÂ³ximo, todos lendo e escrevendo no memory.md, com a auditoria realimentando o ciclo" width="100%">
 </p>
 
 1. **Pergunta** algumas perguntas simples sobre a camada atual, entêÂ£o para e espera.
@@ -184,9 +184,9 @@ Cada arquivo êÂ© real, ancorado no seu objetivo, e seu para guardar.
 
 ## Como ela êÂ© construêÂ­da
 
-- `skills/os-agentes/SKILL.md`, o controlador. êâ° invocada sêÂ³ pelo usuêÂ¡rio, guarda as regras de ouro (fale como gente, um pequeno passo por vez, quem constrêÂ³i êÂ© vocêÂª, nunca seja genêÂ©rica, sempre persista, proteja dados sensêÂ­veis, sem travessêÂµes), as guardas, e a lêÂ³gica de cada fluxo.
-- `skills/os-agentes/references/layer-playbook.md`, o detalhe de treino de cada camada: uma explicaêÂ§êÂ£o em portuguêÂªs claro, uma analogia, as 2 ou 3 perguntas a fazer, o artefato a construir, e a checagem de pronto.
-- `skills/os-agentes/references/audit-rubric.md`, como pontuar cada camada (Faltando, Iniciada, SêÂ³lida, Compondo), o teste de nêÂ£o-genêÂ©rico, a precedêÂªncia de priorizaêÂ§êÂ£o, e as checagens de campo sensêÂ­vel e de escrita de volta.
+- `skills/arckhe-os-agentes/SKILL.md`, o controlador. êâ° invocada sêÂ³ pelo usuêÂ¡rio, guarda as regras de ouro (fale como gente, um pequeno passo por vez, quem constrêÂ³i êÂ© vocêÂª, nunca seja genêÂ©rica, sempre persista, proteja dados sensêÂ­veis, sem travessêÂµes), as guardas, e a lêÂ³gica de cada fluxo.
+- `skills/arckhe-os-agentes/references/layer-playbook.md`, o detalhe de treino de cada camada: uma explicaêÂ§êÂ£o em portuguêÂªs claro, uma analogia, as 2 ou 3 perguntas a fazer, o artefato a construir, e a checagem de pronto.
+- `skills/arckhe-os-agentes/references/audit-rubric.md`, como pontuar cada camada (Faltando, Iniciada, SêÂ³lida, Compondo), o teste de nêÂ£o-genêÂ©rico, a precedêÂªncia de priorizaêÂ§êÂ£o, e as checagens de campo sensêÂ­vel e de escrita de volta.
 
 As referêÂªncias sêÂ£o carregadas sêÂ³ quando necessêÂ¡rio, entêÂ£o o controlador fica enxuto.
 
@@ -199,7 +199,7 @@ O OS Agentes **nêÂ£o executa** tarefas por vocêÂª no dia a dia. Ele **
 êâ° aêÂ­ que entra uma plataforma de execuêÂ§êÂ£o como o **OpenClaw** (o "Jarvis" que roda os agentes): ela pega a base que vocêÂª preparou aqui e a coloca para trabalhar, mensagens (WhatsApp, Telegram, e-mail), automaêÂ§êÂµes, ferramentas e dashboards. **O OS Agentes prepara a base; o OpenClaw roda o agente.**
 
 <p align="center">
-  <img src="skills/os-agentes/assets/os-agentes-vs-openclaw.png" alt="OS Agentes versus OpenClaw: êÂ  esquerda o OS Agentes constrêÂ³i a base (arquitetura, lêÂ³gica e estrutura: Identidade, Contexto, Regras, Skills, Tools, Agentes, formando o Agentic OS); êÂ  direita o OpenClaw roda o agente em execuêÂ§êÂ£o (mensagens, automaêÂ§êÂµes, ferramentas e dashboards, monitorando, tomando aêÂ§êÂµes, aprendendo e entregando resultados)" width="100%">
+  <img src="skills/arckhe-os-agentes/assets/os-agentes-vs-openclaw.png" alt="OS Agentes versus OpenClaw: êÂ  esquerda o OS Agentes constrêÂ³i a base (arquitetura, lêÂ³gica e estrutura: Identidade, Contexto, Regras, Skills, Tools, Agentes, formando o Agentic OS); êÂ  direita o OpenClaw roda o agente em execuêÂ§êÂ£o (mensagens, automaêÂ§êÂµes, ferramentas e dashboards, monitorando, tomando aêÂ§êÂµes, aprendendo e entregando resultados)" width="100%">
 </p>
 
 > **VocêÂª constrêÂ³i a base. Ele roda o agente.** O erro nêÂº 1 êÂ© pular direto para a execuêÂ§êÂ£o sem fundaêÂ§êÂ£o, e êÂ© por isso que o OS Agentes vem primeiro.
@@ -235,6 +235,6 @@ Pode, e deve. Os arquivos sêÂ£o seus. Edite-os direto, entêÂ£o rode `/
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
