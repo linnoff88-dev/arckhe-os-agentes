@@ -1,4 +1,4 @@
-[![arckhe-os-agentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-os-agentes/)
+[![arckhe-os-agentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-os-agentes/guia/)
 
 <p align="center">
   <img src="skills/arckhe-os-agentes/assets/os-agentes-banner.png" alt="OS Agentes, o Arquiteto de Sistemas de IA: você constrói a base. As seis camadas Identidade, Contexto, Regras, Skills, Tools e Agentes formando o Agentic OS, sob o lema arquitetura, lógica e estrutura. Não é sobre executar, é sobre estruturar a fundação." width="100%">
@@ -6,7 +6,7 @@
 
 # /os-agentes
 
-📘 **Guia visual (landing + passo a passo):** [https://linnoff88-dev.github.io/arckhe-os-agentes/guia](https://linnoff88-dev.github.io/arckhe-os-agentes/guia/)
+📘 **Guia visual (landing + passo a passo):** [https://linnoff88-dev.github.io/arckhe-os-agentes/guia/](https://linnoff88-dev.github.io/arckhe-os-agentes/guia/)
 
 > **O que é isto, em uma frase:** uma skill do Claude Code que pega na sua mão e te guia, passo a passo, na construção do seu próprio **OS agêntico** (um sistema operacional feito de arquivos, que entende o seu objetivo e trabalha por você), uma camada de cada vez, dentro de qualquer pasta. Você não precisa saber programar. A skill faz o trabalho técnico. Você só toma as decisões.
 
